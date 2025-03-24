@@ -1,5 +1,5 @@
 ### Bools
-These are the most basic variables possible but are part of the lifeblood of Beatblock
+These are the most basic variables possible but are part of the lifeblood of Beatblock and can be found through out.
 
 
 #### Standard Bools
@@ -32,4 +32,4 @@ These are the most basic variables possible but are part of the lifeblood of Bea
 | startClickFromSlider      | false   | Should do something?                                                                                              |
 | And more variables        | yes     | Should there be more vars?                                                                                        |
 
-THE INCONSISTENCIES ARE **NOT MY FAULT, blame the devs.** (jk they are amazing people, please don't yell at them)
+_INCONSISTENCIES_ with in variables' name convention exist in every game, Beatblock is not immune to these issues as well.
