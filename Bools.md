@@ -1,4 +1,3 @@
-### Bools
 These are the most basic variables possible but are part of the lifeblood of Beatblock and can be found through out.
 
 
